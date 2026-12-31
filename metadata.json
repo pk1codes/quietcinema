@@ -1,0 +1,8 @@
+{
+  "name": "QuietCinema",
+  "description": "A calm, clutter-free, zero-cost movie streaming and discovery PWA featuring public-domain classics, open-source cinema, official trailers, and a distraction-free Theater Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
